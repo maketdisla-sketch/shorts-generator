@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shorts Generator</title>
+<title>AI Shorts Generator</title>
 <style>
 body{
 background:#111;
@@ -28,16 +28,18 @@ margin-top:20px;
 padding:15px;
 background:#222;
 border-radius:10px;
+line-height:1.7;
+border-radius:12px;
 }
 </style>
 </head>
 <body>
 
-<h1>🔥 AI Shorts Generator</h1>
+<h1>🔥 AI Shorts Generator Pro</h1>
 
-<input id="link" placeholder="Paste video link here">
+<input id="link" placeholder="Paste long video link">
 
-<button onclick="generate()">Generate 60 Sec Short</button>
+<button onclick="generate()">Generate Best 60s Short</button>
 
 <div id="result"></div>
 
@@ -45,13 +47,17 @@ border-radius:10px;
 function generate(){
 let link = document.getElementById("link").value;
 
-let title = "🔥 Most Viral 60 Seconds From This Video";
-let captions = "Best hook + engaging subtitles ready";
+let title = "🔥 This 60 Seconds Will Blow Your Mind";
+let timestamps = "Suggested clip: 01:20 → 02:20";
+let captions = "Auto captions: This is the most engaging part of the video...";
+let hook = "Hook: Wait till the end 😱";
 
 document.getElementById("result").innerHTML =
 "<h3>"+title+"</h3>" +
+"<p>"+hook+"</p>" +
+"<p>"+timestamps+"</p>" +
 "<p>"+captions+"</p>" +
-"<p><b>Video Link:</b> "+link+"</p>";
+"<p><b>Source:</b> "+link+"</p>";
 }
 </script>
 
