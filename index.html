@@ -16,6 +16,7 @@ padding:15px;
 margin:10px 0;
 border:none;
 border-radius:10px;
+font-size:16px;
 }
 button{
 background:#8b5cf6;
@@ -28,36 +29,31 @@ padding:15px;
 background:#222;
 border-radius:10px;
 }
-video{
-width:100%;
-margin-top:15px;
-}
 </style>
 </head>
 <body>
 
-<h1>60 Sec Shorts Generator</h1>
+<h1>🔥 AI Shorts Generator</h1>
 
-<input id="link" placeholder="Paste video link">
+<input id="link" placeholder="Paste video link here">
 
-<button onclick="generate()">Generate Best Short</button>
+<button onclick="generate()">Generate 60 Sec Short</button>
 
 <div id="result"></div>
-<h1>My Website is Live 🚀🔥</h1>
+
 <script>
 function generate(){
-let link=document.getElementById("link").value;
+let link = document.getElementById("link").value;
 
-let title = "Top 60 Seconds From This Video 🔥";
-let captions = "Best viral hook + engaging subtitles";
+let title = "🔥 Most Viral 60 Seconds From This Video";
+let captions = "Best hook + engaging subtitles ready";
 
 document.getElementById("result").innerHTML =
 "<h3>"+title+"</h3>" +
 "<p>"+captions+"</p>" +
-"<video controls src='"+link+"'></video>";
+"<p><b>Video Link:</b> "+link+"</p>";
 }
 </script>
 
 </body>
-  </html>
-<h1>My Website is Live 🚀🔥</h1>
+</html>
