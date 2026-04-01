@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shorts Generator</title>
+<style>
+body{
+background:#111;
+color:white;
+font-family:Arial;
+padding:20px;
+}
+input,button{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+button{
+background:#8b5cf6;
+color:white;
+font-weight:bold;
+}
+#result{
+margin-top:20px;
+padding:15px;
+background:#222;
+border-radius:10px;
+}
+video{
+width:100%;
+margin-top:15px;
+}
+</style>
+</head>
+<body>
+
+<h1>60 Sec Shorts Generator</h1>
+
+<input id="link" placeholder="Paste video link">
+
+<button onclick="generate()">Generate Best Short</button>
+
+<div id="result"></div>
+
+<script>
+function generate(){
+let link=document.getElementById("link").value;
+
+let title = "Top 60 Seconds From This Video 🔥";
+let captions = "Best viral hook + engaging subtitles";
+
+document.getElementById("result").innerHTML =
+"<h3>"+title+"</h3>" +
+"<p>"+captions+"</p>" +
+"<video controls src='"+link+"'></video>";
+}
+</script>
+
+</body>
+  </html>
